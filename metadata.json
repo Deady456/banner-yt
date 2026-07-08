@@ -1,0 +1,6 @@
+{
+  "name": "Rak Anime YouTube Studio",
+  "description": "Studio branding interaktif untuk membuat logo (avatar), banner bertema miniatur anime, serta optimasi konten YouTube dengan asisten AI Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
